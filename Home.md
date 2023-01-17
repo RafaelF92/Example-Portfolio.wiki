@@ -1,5 +1,5 @@
 # Heading 1
-
+![](https://github.com/RafaelF92/Example-Portfolio/blob/main/64j92sp.jpg)
 Here is my text
 
 ## Heading 2
